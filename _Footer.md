@@ -1,1 +1,0 @@
-© 2016 GitHub, Inc.   [Terms](https://help.github.com/articles/github-terms-of-service/)   [Privacy](https://help.github.com/articles/github-privacy-policy/)   [Security](https://help.github.com/articles/github-security/)   [Contact](https://github.com/contact)   [Help](https://help.github.com/)

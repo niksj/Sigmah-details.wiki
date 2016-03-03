@@ -1,3 +1,4 @@
+[Home](https://github.com/niksj/Sigmah-details/wiki)       
 [irc channel](http://wiki.sigmah.org/doku.php?id=contributorguide:projectcommunitycommunication#sigmah_irc_channelwhere_we_can_chat_live)      
 [Mailing List](http://wiki.sigmah.org/doku.php?id=contributorguide:projectcommunitycommunication#sigmah-devthe_fundamental_developer_s_mailing_list)     
 [Contact Email](mailto:contact@sigmah.org)    
